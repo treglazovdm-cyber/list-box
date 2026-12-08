@@ -946,7 +946,8 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
 @media(max-width:780px){.hero-panels-staggered{display:none}}
 
 .hero-panel-right img{left:-2.5%;top:-2%;width:105%;height:105%;object-fit:fill}
-.hero-panel-right{filter:drop-shadow(0 0 4px rgba(0,200,255,.25))}
+.hero-panel-right{filter:drop-shadow(0 0 3px rgba(196,244,255,.75)) drop-shadow(0 0 8px rgba(0,174,255,.4))}
+.hero-panel-right::after{content:"";position:absolute;inset:6.4% 9.5% 3% 9.2%;border:1.5px solid #e7fbff;box-shadow:0 0 3px rgba(231,251,255,.95),inset 0 0 3px rgba(205,246,255,.7),0 0 9px rgba(0,185,232,.7);pointer-events:none;z-index:2}
   </style>
 <style>.product-grid .published-card:nth-child(n){grid-column:auto}.published-card{padding:12px;border-radius:4px}.published-card .product-info{padding:16px 0 4px}.published-card .photo-link{display:block;cursor:pointer}.published-card .photo-link img{display:block;width:100%;height:auto;border-radius:0}</style></head>
 <body>
