@@ -903,6 +903,14 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
 @media(min-width:781px) and (max-width:1100px){.beam-showcase{height:380px}}
 @media(max-width:780px){.beam-showcase{display:none}}
 
+
+.hero-examples{display:grid;grid-template-columns:.85fr 1.15fr;align-items:end;gap:0;height:510px}
+.hero-example{margin:0;min-width:0;text-align:center}.hero-example img{display:block;width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 3px 14px rgba(0,0,0,.4))}
+.hero-example-panel{padding-bottom:65px}.hero-example-panel img{height:310px}.hero-example-stand img{height:430px}
+.hero-example figcaption{color:#dbeefa;font-size:18px;font-weight:600;line-height:1.35;margin-top:8px}.hero-example figcaption span{display:block;margin-top:7px;color:#8aaec5;font-size:11px;font-weight:400}
+@media(min-width:781px) and (max-width:1100px){.hero-examples{height:380px}.hero-example-panel{padding-bottom:45px}.hero-example-panel img{height:250px}.hero-example-stand img{height:320px}.hero-example figcaption{font-size:15px}.hero-example figcaption span{font-size:10px}}
+@media(max-width:780px){.hero-examples{display:none}}
+
   </style>
 <style>.product-grid .published-card:nth-child(n){grid-column:auto}.published-card{padding:12px;border-radius:4px}.published-card .product-info{padding:16px 0 4px}.published-card .photo-link{display:block;cursor:pointer}.published-card .photo-link img{display:block;width:100%;height:auto;border-radius:0}</style></head>
 <body>
@@ -932,79 +940,15 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
           <div class="hero-services"><span>Световые панели</span><span>Печать и дизайн</span><span>Установка</span></div>
         </div>
 
-        <div class="beam-showcase">
-<svg class="hero-products" viewBox="0 0 640 510" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-products-title hero-products-desc">
-  <title id="hero-products-title">Световая панель и А-образный световой штендер</title>
-  <desc id="hero-products-desc">Примеры оформления: настенная панель с меню кофейни и напольный штендер с рекламным постером. Внешний вид показан схематично.</desc>
-  <defs>
-    <linearGradient id="frame-metal" x1="30" y1="50" x2="540" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#e2f5ff"/><stop offset=".2" stop-color="#547689"/><stop offset=".48" stop-color="#c5e4f4"/><stop offset=".73" stop-color="#466175"/><stop offset="1" stop-color="#d3f0ff"/></linearGradient>
-    <linearGradient id="menu-bg" x1="50" y1="60" x2="220" y2="370" gradientUnits="userSpaceOnUse"><stop stop-color="#1b4562"/><stop offset="1" stop-color="#071725"/></linearGradient>
-    <linearGradient id="stand-bg" x1="380" y1="100" x2="530" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#145480"/><stop offset=".5" stop-color="#0b283f"/><stop offset="1" stop-color="#08131e"/></linearGradient>
-    <linearGradient id="cup" x1="85" y1="190" x2="180" y2="310" gradientUnits="userSpaceOnUse"><stop stop-color="#f0dfc0"/><stop offset=".4" stop-color="#d4b68b"/><stop offset="1" stop-color="#9c7d52"/></linearGradient>
-    <radialGradient id="floor-light"><stop stop-color="#08779d" stop-opacity=".3"/><stop offset="1" stop-color="#08779d" stop-opacity="0"/></radialGradient>
-    <filter id="led-glow" x="-35%" y="-25%" width="170%" height="150%"><feGaussianBlur stdDeviation="3"/></filter>
-    <filter id="product-shadow" x="-35%" y="-20%" width="180%" height="160%"><feDropShadow dx="10" dy="14" stdDeviation="12" flood-color="#000" flood-opacity=".65"/></filter>
-    <clipPath id="stand-poster-clip"><path d="M385 111L519 129L542 409L361 394Z"/></clipPath>
-  </defs>
-  <ellipse cx="355" cy="448" rx="268" ry="37" fill="url(#floor-light)"/>
-  <path d="M17 434H625" stroke="#1b384a"/>
-  <!-- Wall-mounted panel, illuminated frame and a sample café poster. -->
-  <g filter="url(#product-shadow)">
-    <rect x="34" y="46" width="226" height="336" fill="#08111c" stroke="#58c9ff" stroke-width="4" filter="url(#led-glow)"/>
-    <rect x="34" y="46" width="226" height="336" fill="#09121d" stroke="url(#frame-metal)" stroke-width="4"/>
-    <rect x="40" y="52" width="214" height="324" fill="url(#menu-bg)" stroke="#d3f7ff" stroke-width="2"/>
-    <path d="M53 67H91" stroke="#4fe2f5" stroke-width="2"/>
-    <text x="54" y="86" fill="#a5d9ec" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">COFFEE &amp; MORE</text>
-    <text x="53" y="126" fill="#f3f8f6" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-1">КОФЕ</text>
-    <text x="54" y="153" fill="#4de0f4" font-family="Arial,sans-serif" font-size="21" font-weight="700">С СОБОЙ</text>
-    <ellipse cx="150" cy="312" rx="65" ry="11" fill="#030b13" opacity=".5"/>
-    <path d="M91 209L106 299Q148 316 184 299L198 209Z" fill="url(#cup)"/>
-    <path d="M98 246L107 285Q146 298 185 285L192 246Q144 259 98 246Z" fill="#164259"/>
-    <circle cx="146" cy="272" r="13" stroke="#bce8e7"/>
-    <path d="M138 273Q142 260 153 268Q149 282 138 273Z" fill="#bce8e7"/>
-    <path d="M88 208Q142 188 201 207L204 215Q147 230 86 215Z" fill="#131e27"/>
-    <path d="M98 202Q145 188 193 201" stroke="#9fb4c0" stroke-width="3"/>
-    <path d="M128 183Q117 168 130 158M149 181Q137 166 152 156M169 183Q160 172 170 164" stroke="#94d5e0" stroke-width="2" stroke-linecap="round" opacity=".65"/>
-    <path d="M55 337H236" stroke="#7b9dab" stroke-opacity=".5"/>
-    <text x="55" y="355" fill="#d2e4e9" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">ВАШЕ МЕНЮ В НОВОМ СВЕТЕ</text>
-    <circle cx="37" cy="49" r="1.3" fill="#effaff"/><circle cx="257" cy="379" r="1.3" fill="#effaff"/>
-  </g>
-  <!-- The rear legs and crossbar establish the folding A-frame shape. -->
-  <g filter="url(#product-shadow)">
-    <path d="M380 98L531 119L616 435L464 416Z" fill="#0b1825" stroke="#526c7e" stroke-width="5"/>
-    <path d="M531 119L616 435M380 98L464 416" stroke="url(#frame-metal)" stroke-width="4"/>
-    <path d="M460 396L608 414" stroke="#6c8a9e" stroke-width="4"/>
-    <path d="M543 350L594 364" stroke="#547b94" stroke-width="4"/>
-    <path d="M351 403L345 448M552 421L556 455M615 434L621 454" stroke="#9cbfd1" stroke-width="6" stroke-linecap="round"/>
-    <path d="M380 98L531 119L554 421L350 404Z" fill="#080f18" stroke="#54c7ff" stroke-width="5" filter="url(#led-glow)"/>
-    <path d="M380 98L531 119L554 421L350 404Z" fill="#080f18" stroke="url(#frame-metal)" stroke-width="4"/>
-    <path d="M385 111L519 129L542 409L361 394Z" fill="url(#stand-bg)" stroke="#ccf4ff" stroke-width="1.5"/>
-    <g clip-path="url(#stand-poster-clip)">
-      <path d="M362 381Q412 261 550 226" stroke="#00d9f0" stroke-width="30" opacity=".1"/>
-      <path d="M359 373Q412 261 550 228" stroke="#00d9f0" stroke-width="2"/>
-      <path d="M389 150L421 154" stroke="#4de0f4" stroke-width="2"/>
-      <g transform="translate(390 170) skewY(7)">
-        <text fill="#9dd4e8" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">МЕСТО ДЛЯ</text>
-        <text y="38" fill="#f4f9ff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-1">ВАШЕЙ</text>
-        <text y="72" fill="#f4f9ff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="-1">РЕКЛАМЫ</text>
-        <text y="98" fill="#58e1f3" font-family="Arial,sans-serif" font-size="11">Будьте заметнее.</text>
-      </g>
-      <g transform="translate(380 342) skewY(5)">
-        <rect width="138" height="24" rx="2" fill="#00d5ed"/>
-        <text x="69" y="16" text-anchor="middle" fill="#062430" font-family="Arial,sans-serif" font-weight="700" font-size="10">ВАШ БРЕНД ЗДЕСЬ</text>
-        <text x="4" y="44" fill="#b2d8e6" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.2">ПОСТЕР МОЖНО ЗАМЕНИТЬ</text>
-      </g>
-    </g>
-    <path d="M375 94L395 97L396 105L376 102ZM511 112L533 115L534 123L512 120Z" fill="#a9c7d7" stroke="#283c4c"/>
-  </g>
-  <g font-family="Arial,sans-serif" text-anchor="middle">
-    <text x="147" y="423" fill="#dbedfa" font-size="21" font-weight="600">Световая панель</text>
-    <text x="147" y="445" fill="#7fa3bb" font-size="12">Для меню, витрин и рекламы</text>
-    <text x="487" y="482" fill="#dbedfa" font-size="21" font-weight="600">Световой штендер</text>
-    <text x="487" y="503" fill="#7fa3bb" font-size="12">А-образная напольная конструкция</text>
-  </g>
-</svg>
-
+        <div class="beam-showcase hero-examples" aria-label="Примеры оформления световой панели и штендера">
+          <figure class="hero-example hero-example-panel">
+            <img src="/assets/panel-shawarma.webp" alt="Тонкая световая панель с постером «Шаурма» и светящимися краями" width="948" height="1659" loading="lazy" decoding="async">
+            <figcaption>Световая панель<span>Для меню, витрин и рекламы</span></figcaption>
+          </figure>
+          <figure class="hero-example hero-example-stand">
+            <img src="/assets/stand-coffee-pastries.webp" alt="А-образный световой штендер с постером «Кофе и Пирожные»" width="1254" height="1254" loading="lazy" decoding="async">
+            <figcaption>Световой штендер<span>Напольная А-образная конструкция</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
