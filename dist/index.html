@@ -927,6 +927,13 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
 @media(min-width:781px) and (max-width:1100px){.hero-scene{height:405px}.hero-scene .hero-example-panel{height:265px;width:38%}.hero-scene-left{top:26px}.hero-scene-right{top:0}.hero-scene .hero-scene-center{height:300px;bottom:28px}.hero-scene-caption{font-size:13px}}
 @media(max-width:780px){.hero-scene{display:none}}
 
+
+.hero-panels{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;height:510px}
+.hero-panels-image{display:block;width:100%;height:auto;max-height:450px;object-fit:contain;transform:none}
+.hero-panels-caption{margin:0;color:#b2cfe4;text-align:center;font-size:16px;line-height:1.5}
+@media(min-width:781px) and (max-width:1100px){.hero-panels{height:405px;gap:16px}.hero-panels-caption{font-size:13px}}
+@media(max-width:780px){.hero-panels{display:none}}
+
   </style>
 <style>.product-grid .published-card:nth-child(n){grid-column:auto}.published-card{padding:12px;border-radius:4px}.published-card .product-info{padding:16px 0 4px}.published-card .photo-link{display:block;cursor:pointer}.published-card .photo-link img{display:block;width:100%;height:auto;border-radius:0}</style></head>
 <body>
@@ -956,20 +963,9 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
           <div class="hero-services"><span>Световые панели</span><span>Печать и дизайн</span><span>Установка</span></div>
         </div>
 
-        <div class="beam-showcase hero-examples hero-scene" aria-label="Примеры: две настенные световые панели и А-образный штендер на переднем плане">
-          <figure class="hero-example hero-example-panel hero-scene-left">
-            <img src="/assets/panel-shawarma.webp" alt="Настенная световая панель с постером «Шаурма» слева" width="948" height="1659" loading="lazy" decoding="async">
-            <figcaption>Световая панель с меню</figcaption>
-          </figure>
-          <figure class="hero-example hero-example-panel hero-scene-right">
-            <img src="/assets/panel-flowers.webp" alt="Настенная световая панель с постером «Цветы» справа" width="948" height="1659" loading="lazy" decoding="async">
-            <figcaption>Световая панель с рекламой цветов</figcaption>
-          </figure>
-          <figure class="hero-example hero-example-stand hero-scene-center">
-            <img src="/assets/stand-coffee-pastries.webp" alt="А-образный световой штендер «Кофе и Пирожные» впереди по центру" width="1254" height="1254" loading="lazy" decoding="async">
-            <figcaption>А-образный световой штендер</figcaption>
-          </figure>
-          <p class="hero-scene-caption">Световые панели и штендеры для бизнеса</p>
+        <div class="beam-showcase hero-panels" aria-label="Три ровно расположенные настенные световые панели">
+          <img class="hero-panels-image" src="/assets/panels-showcase.webp" alt="Три световые панели с прямыми вертикальными рамками: Шаурма, Кофе и пирожные, Цветы" width="1774" height="887" loading="lazy" decoding="async">
+          <p class="hero-panels-caption">Световые панели для меню, витрин и рекламы</p>
         </div>
       </div>
     </section>
