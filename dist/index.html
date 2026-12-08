@@ -934,6 +934,17 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
 @media(min-width:781px) and (max-width:1100px){.hero-panels{height:405px;gap:16px}.hero-panels-caption{font-size:13px}}
 @media(max-width:780px){.hero-panels{display:none}}
 
+
+.hero-panels-staggered{display:block;position:relative;height:510px;isolation:isolate}
+.hero-panel-slice{position:absolute;width:38%;aspect-ratio:2/3;overflow:hidden;transform:none}
+.hero-panel-slice img{position:absolute;top:0;width:300%;height:100%;max-width:none;object-fit:fill;transform:none}
+.hero-panel-left{left:2%;top:45px;z-index:1}.hero-panel-left img{left:0}
+.hero-panel-right{right:2%;top:0;z-index:1}.hero-panel-right img{left:-200%}
+.hero-panel-front{left:31%;bottom:40px;z-index:3;filter:drop-shadow(0 10px 12px rgba(0,0,0,.4))}.hero-panel-front img{left:-100%}
+.hero-panels-staggered .hero-panels-caption{position:absolute;bottom:0;left:0;right:0;z-index:4}
+@media(min-width:781px) and (max-width:1100px){.hero-panels-staggered{height:405px}.hero-panel-left{top:32px}.hero-panel-front{bottom:34px}}
+@media(max-width:780px){.hero-panels-staggered{display:none}}
+
   </style>
 <style>.product-grid .published-card:nth-child(n){grid-column:auto}.published-card{padding:12px;border-radius:4px}.published-card .product-info{padding:16px 0 4px}.published-card .photo-link{display:block;cursor:pointer}.published-card .photo-link img{display:block;width:100%;height:auto;border-radius:0}</style></head>
 <body>
@@ -963,8 +974,10 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
           <div class="hero-services"><span>Световые панели</span><span>Печать и дизайн</span><span>Установка</span></div>
         </div>
 
-        <div class="beam-showcase hero-panels" aria-label="Три ровно расположенные настенные световые панели">
-          <img class="hero-panels-image" src="/assets/panels-showcase.webp" alt="Три световые панели с прямыми вертикальными рамками: Шаурма, Кофе и пирожные, Цветы" width="1774" height="887" loading="lazy" decoding="async">
+        <div class="beam-showcase hero-panels hero-panels-staggered" aria-label="Три световые панели: две позади, центральная ниже на переднем плане">
+          <div class="hero-panel-slice hero-panel-left"><img src="/assets/panels-showcase.webp" alt="Световая панель «Шаурма» слева" width="1774" height="887" loading="lazy" decoding="async"></div>
+          <div class="hero-panel-slice hero-panel-right"><img src="/assets/panels-showcase.webp" alt="Световая панель «Цветы» справа" width="1774" height="887" loading="lazy" decoding="async"></div>
+          <div class="hero-panel-slice hero-panel-front"><img src="/assets/panels-showcase.webp" alt="Световая панель «Кофе и пирожные» впереди по центру" width="1774" height="887" loading="lazy" decoding="async"></div>
           <p class="hero-panels-caption">Световые панели для меню, витрин и рекламы</p>
         </div>
       </div>
