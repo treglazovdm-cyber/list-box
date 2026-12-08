@@ -911,6 +911,22 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
 @media(min-width:781px) and (max-width:1100px){.hero-examples{height:380px}.hero-example-panel{padding-bottom:45px}.hero-example-panel img{height:250px}.hero-example-stand img{height:320px}.hero-example figcaption{font-size:15px}.hero-example figcaption span{font-size:10px}}
 @media(max-width:780px){.hero-examples{display:none}}
 
+
+.hero-scene{position:relative;display:block;height:530px;isolation:isolate}
+.hero-scene::before{inset:10px -25px;background:radial-gradient(ellipse at 50% 63%,rgba(0,142,234,.18),transparent 68%)}
+.hero-scene::after{content:"";position:absolute;left:2%;right:0;bottom:40px;height:85px;background:radial-gradient(ellipse at center,rgba(0,148,212,.18),transparent 68%);border-top:1px solid rgba(58,127,170,.15);transform:perspective(300px) rotateX(40deg);z-index:0}
+.hero-scene .hero-example{position:absolute;margin:0;padding:0}
+.hero-scene .hero-example-panel{width:37%;height:345px;z-index:1}
+.hero-scene .hero-example-panel img{width:100%;height:100%;object-fit:contain;object-position:center}
+.hero-scene-left{left:-2%;top:48px;transform:perspective(900px) rotateY(12deg) rotate(-2deg)}
+.hero-scene-right{right:-2%;top:2px;transform:perspective(900px) rotateY(-12deg) rotate(2deg)}
+.hero-scene .hero-scene-center{left:15%;bottom:36px;width:75%;height:400px;z-index:3}
+.hero-scene .hero-scene-center img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 15px 16px rgba(0,0,0,.5))}
+.hero-scene figcaption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.hero-scene-caption{position:absolute;bottom:0;left:0;right:0;margin:0;text-align:center;color:#b2cfe4;font-size:16px;line-height:1.5;z-index:4}
+@media(min-width:781px) and (max-width:1100px){.hero-scene{height:405px}.hero-scene .hero-example-panel{height:265px;width:38%}.hero-scene-left{top:26px}.hero-scene-right{top:0}.hero-scene .hero-scene-center{height:300px;bottom:28px}.hero-scene-caption{font-size:13px}}
+@media(max-width:780px){.hero-scene{display:none}}
+
   </style>
 <style>.product-grid .published-card:nth-child(n){grid-column:auto}.published-card{padding:12px;border-radius:4px}.published-card .product-info{padding:16px 0 4px}.published-card .photo-link{display:block;cursor:pointer}.published-card .photo-link img{display:block;width:100%;height:auto;border-radius:0}</style></head>
 <body>
@@ -940,15 +956,20 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
           <div class="hero-services"><span>Световые панели</span><span>Печать и дизайн</span><span>Установка</span></div>
         </div>
 
-        <div class="beam-showcase hero-examples" aria-label="Примеры оформления световой панели и штендера">
-          <figure class="hero-example hero-example-panel">
-            <img src="/assets/panel-shawarma.webp" alt="Тонкая световая панель с постером «Шаурма» и светящимися краями" width="948" height="1659" loading="lazy" decoding="async">
-            <figcaption>Световая панель<span>Для меню, витрин и рекламы</span></figcaption>
+        <div class="beam-showcase hero-examples hero-scene" aria-label="Примеры: две настенные световые панели и А-образный штендер на переднем плане">
+          <figure class="hero-example hero-example-panel hero-scene-left">
+            <img src="/assets/panel-shawarma.webp" alt="Настенная световая панель с постером «Шаурма» слева" width="948" height="1659" loading="lazy" decoding="async">
+            <figcaption>Световая панель с меню</figcaption>
           </figure>
-          <figure class="hero-example hero-example-stand">
-            <img src="/assets/stand-coffee-pastries.webp" alt="А-образный световой штендер с постером «Кофе и Пирожные»" width="1254" height="1254" loading="lazy" decoding="async">
-            <figcaption>Световой штендер<span>Напольная А-образная конструкция</span></figcaption>
+          <figure class="hero-example hero-example-panel hero-scene-right">
+            <img src="/assets/panel-flowers.webp" alt="Настенная световая панель с постером «Цветы» справа" width="948" height="1659" loading="lazy" decoding="async">
+            <figcaption>Световая панель с рекламой цветов</figcaption>
           </figure>
+          <figure class="hero-example hero-example-stand hero-scene-center">
+            <img src="/assets/stand-coffee-pastries.webp" alt="А-образный световой штендер «Кофе и Пирожные» впереди по центру" width="1254" height="1254" loading="lazy" decoding="async">
+            <figcaption>А-образный световой штендер</figcaption>
+          </figure>
+          <p class="hero-scene-caption">Световые панели и штендеры для бизнеса</p>
         </div>
       </div>
     </section>
