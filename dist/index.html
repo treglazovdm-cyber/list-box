@@ -938,8 +938,8 @@ h1,h2,h3{color:#f4f8ff}.primary{border:1px solid #00d5ed;background:#00d5ed;colo
 .hero-panels-staggered{display:block;position:relative;height:510px;isolation:isolate}
 .hero-panel-slice{position:absolute;width:38%;aspect-ratio:2/3;overflow:hidden;transform:none}
 .hero-panel-slice img{position:absolute;top:0;width:300%;height:100%;max-width:none;object-fit:fill;transform:none}
-.hero-panel-left{left:2%;top:45px;z-index:1}.hero-panel-left img{left:0}
-.hero-panel-right{right:2%;top:0;z-index:1}.hero-panel-right img{left:-200%}
+.hero-panel-left{left:2%;top:45px;z-index:1;transform:perspective(700px) rotateY(18deg)}.hero-panel-left img{left:0}
+.hero-panel-right{right:2%;top:0;z-index:1;transform:perspective(700px) rotateY(-18deg)}.hero-panel-right img{left:-200%}
 .hero-panel-front{left:31%;bottom:40px;z-index:3;filter:drop-shadow(0 10px 12px rgba(0,0,0,.4))}.hero-panel-front img{left:-100%}
 .hero-panels-staggered .hero-panels-caption{position:absolute;bottom:0;left:0;right:0;z-index:4}
 @media(min-width:781px) and (max-width:1100px){.hero-panels-staggered{height:405px}.hero-panel-left{top:32px}.hero-panel-front{bottom:34px}}
